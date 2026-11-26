@@ -2,8 +2,8 @@
                 --bg: #000000;
                 --wiki-container: #000000;
                 --wiki-card: #242424;
-                --accent: #0c32e9;
-                --accent-hover: #4020da;
+                --accent: #e90c3b;
+                --accent-hover: #da2020;
                 --text: #ffffff;
                 --secondary: #aaaaaa;
                 --border: #333333;
@@ -396,7 +396,7 @@
 
             .wiki-blockquote {
                 background-color: #1b1b1b;
-                border-left: 4px solid #2040da;
+                border-left: 4px solid #e90c3b;
                 margin: 20px 0;
                 padding: 15px 20px;
                 border-radius: 0 8px 8px 0;
@@ -436,7 +436,7 @@
             }
 
             .news-header {
-                background: #202bda;
+                background: #da2020;
                 color: var(--text);
                 font-weight: bold;
                 padding: 12px 18px;
